@@ -1,0 +1,9 @@
+.\gd32\cjson.o: ..\Src\utils\cJSON.c
+.\gd32\cjson.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\gd32\cjson.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\gd32\cjson.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+.\gd32\cjson.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\gd32\cjson.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\float.h
+.\gd32\cjson.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+.\gd32\cjson.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\ctype.h
+.\gd32\cjson.o: ..\Src\utils\cJSON.h

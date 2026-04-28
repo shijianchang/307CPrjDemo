@@ -1,0 +1,92 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.36.0.0
+Copyright (C) 2021 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: guo Administrator, singlee, LIC=CRMW3-A92DL-XCGJ0-B7MFC-6XJRR-9FUXG
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.36.0.0
+Toolchain Path:  d:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.36.0.0
+Dialog DLL:      DCM.DLL V1.17.3.0
+Target DLL:      Segger\JL2CM3.dll V2.99.40.0
+Dialog DLL:      TCM.DLL V1.53.0.0
+ 
+<h2>Project:</h2>
+D:\work\SJC\eback\4G\MC116-北美\GD32-FreeRTOS\MDK-ARM\FreeRTOS.uvprojx
+Project File Date:  12/05/2023
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'd:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'FreeRTOS'
+compiling main.c...
+linking...
+Program Size: Code=92224 RO-data=7292 RW-data=548 ZI-data=47020  
+FromELF: creating hex file...
+After Build - User command #1: fromelf.exe --bin --output "D:\work\SJC\eback\4G\MC116-北美\GD32-FreeRTOS\MDK-ARM\GD32\..\FreeRTOS_MC116_231205.bin" "D:\work\SJC\eback\4G\MC116-北美\GD32-FreeRTOS\MDK-ARM\GD32\FreeRTOS_MC116_231205.axf"
+After Build - User command #2: fromelf.exe -c --output "D:\work\SJC\eback\4G\MC116-北美\GD32-FreeRTOS\MDK-ARM\GD32\..\FreeRTOS_MC116_231205.dis" "D:\work\SJC\eback\4G\MC116-北美\GD32-FreeRTOS\MDK-ARM\GD32\FreeRTOS_MC116_231205.axf"
+".\GD32\FreeRTOS_MC116_231205.axf" - 0 Error(s), 0 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS-FreeRTOS.10.5.1.pack
+                ARM.CMSIS-FreeRTOS.10.5.1
+                Bundle of FreeRTOS for Cortex-M and Cortex-A
+   * Component: Config Variant: FreeRTOS Version: 10.5.1
+   * Component: Core Variant: Cortex-M Version: 10.5.1
+   * Component: Event Groups Version: 10.5.1
+   * Component: Heap Variant: Heap_4 Version: 10.5.1
+   * Component: Timers Version: 10.5.1
+
+Package Vendor: GigaDevice
+                https://gd32mcu.com/data/documents/pack/GigaDevice.GD32F30x_DFP.2.2.1.pack
+                GigaDevice.GD32F30x_DFP.2.2.1
+                GigaDevice GD32F30x Series Device Support and Examples
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\RTOS
+  .\RTE\_FreeRTOS
+  d:\Arm\Packs\ARM\CMSIS-FreeRTOS\10.5.1\CMSIS\RTOS2\FreeRTOS\Include
+  d:\Arm\Packs\ARM\CMSIS-FreeRTOS\10.5.1\Source\include
+  d:\Arm\Packs\ARM\CMSIS-FreeRTOS\10.5.1\Source\portable\RVDS\ARM_CM4F
+  d:\Arm\Packs\GigaDevice\GD32F30x_DFP\2.2.1\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM.FreeRTOS::RTOS:Config:FreeRTOS:10.5.1
+      Include file:  Config\ARMCM\FreeRTOSConfig.h
+
+   * Component: ARM.FreeRTOS::RTOS:Core:Cortex-M:10.5.1
+      Include file:  Source\include\semphr.h
+      Include file:  Source\include\queue.h
+      Source file:   Source\tasks.c
+      Include file:  Source\include\FreeRTOS.h
+      Include file:  Source\include\task.h
+      Source file:   Source\queue.c
+      Source file:   Source\list.c
+      Source file:   Source\portable\RVDS\ARM_CM4F\port.c
+      Source file:   CMSIS\RTOS2\FreeRTOS\Source\freertos_evr.c
+
+   * Component: ARM.FreeRTOS::RTOS:Event Groups:10.5.1
+      Source file:   Source\event_groups.c
+      Include file:  Source\include\event_groups.h
+
+   * Component: ARM.FreeRTOS::RTOS:Heap:Heap_4:10.5.1
+      Source file:   Source\portable\MemMang\heap_4.c
+
+   * Component: ARM.FreeRTOS::RTOS:Timers:10.5.1
+      Include file:  Source\include\timers.h
+      Source file:   Source\timers.c
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>
